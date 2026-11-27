@@ -1,4 +1,4 @@
-# _UserGod_
+# _UserGod_  ПРОЕКТ ЗАБРОШЕН, ОСТОРОЖНО
 # English Description
 
 _UserGod_ is a powerful tool designed to simplify the process of creating, deleting, and switching between user accounts on a PC. With its intuitive interface and robust features, this program is perfect for system administrators, IT professionals, and anyone who needs to manage multiple user accounts on a single computer.
